@@ -1,0 +1,1 @@
+{"decode_steps":["0.125","0.0625","0.00390625"],"domain_codes":[-16,16],"format":"curveops.pwl/1","input_domain":[-2.0,2.0],"segments":[[-16,-4,-5],[-7,-4,44],[-4,-3,102],[1,1,178],[6,8,254]],"target":"silu"}
